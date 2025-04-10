@@ -1,5 +1,7 @@
 Welcome to the fix_wsl2_windows11_build26100plus wiki!
 
+It all started after updating Windows 11 and losing my ubuntu WSL. Everytime I tried to update or install it with "wsl.exe --install" or "--update" I got messages with "catastrophic error" warnings. So I went in a long quest of fixing it with my buddy ChatGPT.
+
 # 🚀 Fixing WSL2 Installation on Windows 11 (Build 26100+)
 
 This guide helps you resolve persistent issues when trying to install WSL2 on **Windows 11 Version 24H2 (Build 26100.3476)** or similar builds, especially when encountering errors like:
